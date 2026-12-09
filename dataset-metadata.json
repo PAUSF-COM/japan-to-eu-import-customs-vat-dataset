@@ -1,0 +1,18 @@
+{
+  "title": "Japan to EU Import Customs & VAT Dataset",
+  "id": "quedejapon/japan-to-eu-import-customs-vat-dataset",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "e-commerce",
+    "customs",
+    "european-union",
+    "japan",
+    "retro-gaming",
+    "vat"
+  ],
+  "description": "Import VAT rates, TARIC 9504.50 0% duty & DUA fees across 27 EU countries. Source: https://quedejapon.com/blogs/japanese-retro-gaming/cost-importing-outside-europe"
+}
